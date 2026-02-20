@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-50 antialiased;
+  }
+}
+
+@layer components {
+  .board {
+    @apply mx-auto mt-4 grid w-fit grid-cols-3 gap-3;
+  }
+
+  .cell {
+    @apply flex h-24 w-24 items-center justify-center rounded-xl bg-slate-800 text-4xl font-bold
+           text-slate-50 shadow-md transition hover:bg-slate-700 active:scale-95;
+  }
+}
